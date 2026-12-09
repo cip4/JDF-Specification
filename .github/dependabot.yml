@@ -10,4 +10,6 @@ updates:
     schedule:
       interval: "weekly"
     assignees:
-      - MichelHartmann
+      - "TBPLtd"
+      - "MichelHartmann"
+      - "rainer-prosi"
